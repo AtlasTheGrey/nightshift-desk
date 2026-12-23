@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NightshiftPostingPack",
+  "type": "object",
+  "required": ["fact", "voiceover", "captions"],
+  "properties": {
+    "fact": {
+      "type": "string",
+      "description": "One historical map-moving fact"
+    },
+    "voiceover": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": { "type": "string" }
+    },
+    "captions": {
+      "type": "object",
+      "properties": {
+        "x": { "type": "string" },
+        "tiktok": { "type": "string" },
+        "reddit": { "type": "string" }
+      }
+    },
+    "affiliate_slot": {
+      "type": "string"
+    }
+  }
+}
